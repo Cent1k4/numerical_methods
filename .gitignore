@@ -1,0 +1,29 @@
+# Visual Studio
+.vs/
+*.vsidx
+*.slnx
+*.vcxproj.user
+*.suo
+
+# Сборка
+bin/
+obj/
+x64/
+x86/
+Debug/
+Release/
+*.exe
+*.obj
+*.pdb
+*.ilk
+*.exp
+*.lib
+*.log
+*.tlog
+*.idb
+*.recipe
+*.lastbuildstate
+
+# Прочее
+*.user
+*.tmp
