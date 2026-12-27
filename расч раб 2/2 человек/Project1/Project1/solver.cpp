@@ -17,6 +17,7 @@ double f1(double x) { return sin(2.0 * x); }
 double f2(double x) { return cos(x); }
 
 double calcA(int i, double h) {
+    if (i == 1) return 0.0;
     double xL = (i - 1) * h;
     double xR = i * h;
     if (xR <= XI) return k1(0.5 * (xL + xR));
